@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SUPER BUD BROS. — 8-Bit NES Deluxe Platformer</title>
+  <meta name="description" content="Super Bud Bros. is an old-school NES Super Mario Bros.-style side-scrolling platformer starring Blaze & Haze on a quest to rescue The Golden Joint from Captain Buzzkill." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cabinet">
+    <!-- Extra-Large High-Contrast NES HUD Bar -->
+    <header class="hud-bar">
+      <div class="hud-group">
+        <span class="bro-tag p1-tag" id="hud-p1-lives">BLAZE x3</span>
+        <span class="state-pill pwr-0" id="hud-p1-state">CHILL</span>
+        <span class="hud-score" id="hud-p1-score">000000</span>
+      </div>
+
+      <div class="hud-center">
+        <span class="nug-counter">🌿 NUGS <strong id="hud-nugs">x00</strong></span>
+        <span class="world-badge" id="hud-world">WORLD 1-1</span>
+        <span class="time-badge">TIME <strong id="hud-time">400</strong></span>
+      </div>
+
+      <div class="hud-group hidden" id="hud-p2-block">
+        <span class="bro-tag p2-tag" id="hud-p2-lives">HAZE x3</span>
+        <span class="state-pill pwr-0" id="hud-p2-state">CHILL</span>
+      </div>
+    </header>
+
+    <!-- Crisp 16:9 Widescreen Pixel-Perfect NES Playfield -->
+    <main class="stage-wrap" id="stage-wrap">
+      <canvas id="game-canvas" width="426" height="240"></canvas>
+      <div class="crt-layer" aria-hidden="true"></div>
+      <div class="overlay visible" id="screen-overlay"></div>
+    </main>
+
+    <!-- Readable Arcade Control Bar -->
+    <footer class="control-bar">
+      <div class="quick-hint">
+        <span><strong>MOVE/PIPE:</strong> A D S / Arrows</span>
+        <span><strong>JUMP:</strong> Space / X / Up</span>
+        <span><strong>SPRINT &amp; FIRE:</strong> Shift / Z</span>
+      </div>
+      <div class="utility-btns">
+        <span class="pad-pill" id="pad-status">KEYBOARD + GAMEPAD</span>
+        <button class="util-btn" id="btn-controls">CONTROLS</button>
+        <button class="util-btn" id="btn-pause">PAUSE</button>
+        <button class="util-btn" id="btn-crt">CRT: OFF</button>
+        <button class="util-btn" id="btn-mute">SOUND: ON</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="audio.js"></script>
+  <script src="sprites.js"></script>
+  <script src="levels.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
